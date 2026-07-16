@@ -14,7 +14,7 @@
   <h3>"Transformando linhas de código em soluções e dados em decisões."</h3>
 
   <p align="center">
-    <a href="https://linkedin.com/in/jessikamelo27-bit" target="_blank">
+    <a href="https://www.linkedin.com/in/jessika-melo-92891a411" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
     </a>
     <a href="mailto:jessika.melo27@gmail.com">
