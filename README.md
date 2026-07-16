@@ -1,9 +1,6 @@
 <!-- 
-  Olá, Jessika! Este arquivo foi estruturado com carinho para destacar suas habilidades.
-  Substitua as seguintes marcações quando subir seu repositório:
-  1. 'SEU_LINKEDIN_AQUI' -> O link do seu perfil no LinkedIn.
-  2. 'SEU_USUARIO_GITHUB' -> O seu nome de usuário no GitHub (ex: jessikamelo).
-  3. 'NOME_DO_REPO' -> O nome exato do repositório correspondente (FYS Bakery Conquest e FitMelo).
+  Olá, Jessika! Este arquivo foi estruturado para destacar suas habilidades.
+  Você pode ajustar o link do seu LinkedIn se o seu usuário de lá for diferente de 'jessikamelo27-bit'.
 -->
 
 <div align="center">
@@ -17,7 +14,7 @@
   <h3>"Transformando linhas de código em soluções e dados em decisões."</h3>
 
   <p align="center">
-    <a href="https://linkedin.com/in/SEU_LINKEDIN_AQUI" target="_blank">
+    <a href="https://linkedin.com/in/jessikamelo27-bit" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
     </a>
     <a href="mailto:jessika.melo27@gmail.com">
@@ -89,14 +86,14 @@ Atualmente, dedico minha rotina a dominar o ecossistema **Java** e a engenharia 
 
 Aqui estão alguns dos principais projetos que desenvolvi ou que tenho orgulho de fazer parte:
 
-#### 🍞 [FYS Bakery Conquest](https://github.com/SEU_USUARIO_GITHUB/NOME_DO_REPO)
+#### 🍞 [FYS Bakery Conquest](https://github.com/jessikamelo27-bit/fys-bakery-conquest)
 > **Gerenciador de Produção Gamificado em Java**
 > 
 > Um projeto focado em gamificar e gerenciar a produção de uma panificadora em Java. Explora conceitos robustos de Programação Orientada a Objetos (POO), organização de classes, lógica de negócio backend e modelagem inicial.
 >
 > 🔧 **Tecnologias principais:** Java, Orientação a Objetos, Estrutura de Repositórios.
 
-#### 📱 [FitMelo](https://github.com/SEU_USUARIO_GITHUB/NOME_DO_REPO)
+#### 📱 [FitMelo](https://github.com/jessikamelo27-bit/fitmelo)
 > **Acompanhamento de Hábitos Saudáveis e Treinos**
 >
 > Aplicação voltada para o acompanhamento de rotinas e hábitos de vida saudável. Permite gerenciar atividades diárias, metas de treino e logs de persistência para acompanhamento de evolução pessoal.
@@ -116,12 +113,11 @@ Aqui estão alguns dos principais projetos que desenvolvi ou que tenho orgulho d
 ### 📊 Estatísticas do GitHub
 
 <div align="center">
-  <!-- As imagens abaixo buscarão seus dados do GitHub dinamicamente. Substitua 'SEU_USUARIO_GITHUB' para ativá-las! -->
-  <a href="https://github.com/SEU_USUARIO_GITHUB">
-    <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Jessika" height="195">
+  <a href="https://github.com/jessikamelo27-bit">
+    <img src="https://github-readme-stats.vercel.app/api?username=jessikamelo27-bit&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Jessika" height="195">
   </a>
-  <a href="https://github.com/SEU_USUARIO_GITHUB">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&theme=radical" alt="Linguagens mais usadas por Jessika" height="195">
+  <a href="https://github.com/jessikamelo27-bit">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jessikamelo27-bit&layout=compact&theme=radical" alt="Linguagens mais usadas por Jessika" height="195">
   </a>
 </div>
 
