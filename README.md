@@ -1,10 +1,9 @@
 <!-- 
-  Olá, Jessika! Este arquivo foi estruturado para destacar suas habilidades.
-  Você pode ajustar o link do seu LinkedIn se o seu usuário de lá for diferente de 'jessikamelo27-bit'.
+  Olá, Jessika! Este arquivo foi estruturado e aprimorado com base nas avaliações do Tech Lead/Recrutador.
 -->
 
 <div align="center">
-  <!-- Banner personalizado criado especialmente para o seu perfil -->
+  <!-- Banner personalizado elegante com fundo escuro e detalhes em verde -->
   <img src="github_profile_banner.png" alt="Jessika Melo Banner" width="100%">
   
   <br><br>
@@ -27,9 +26,23 @@
 
 ### 🚀 Sobre Mim
 
-Desenvolvedora Full Stack em formação e estudante de **Análise e Desenvolvimento de Sistemas**. Sou apaixonada por desvendar a lógica por trás do back-end, estruturar bancos de dados eficientes e dar vida a dados complexos através de análises visuais.
+Desenvolvedora Full Stack em formação, com foco em desenvolvimento Backend com Java, bancos de dados relacionais e análise de dados. Sou apaixonada por desvendar a lógica por trás do back-end, estruturar bancos de dados eficientes e dar vida a dados complexos através de análises visuais.
 
 Atualmente, dedico minha rotina a dominar o ecossistema **Java** e a engenharia de dados com **SQL**, sempre buscando construir aplicações robustas, escaláveis e limpas.
+
+---
+
+### 🎯 Objetivo Profissional
+
+Busco minha primeira oportunidade como Desenvolvedora Full Stack ou Backend Java, contribuindo com soluções bem estruturadas enquanto continuo evoluindo tecnicamente.
+
+---
+
+### 🧠 Minhas Soft Skills
+
+* ✔ **Resolução de problemas**
+* ✔ **Aprendizado contínuo**
+* ✔ **Organização**
 
 ---
 
@@ -87,26 +100,26 @@ Atualmente, dedico minha rotina a dominar o ecossistema **Java** e a engenharia 
 Aqui estão alguns dos principais projetos que desenvolvi ou que tenho orgulho de fazer parte:
 
 #### 🍞 [FYS Bakery Conquest](https://github.com/jessikamelo27-bit/fys-bakery-conquest)
-> **Gerenciador de Produção Gamificado em Java**
-> 
-> Um projeto focado em gamificar e gerenciar a produção de uma panificadora em Java. Explora conceitos robustos de Programação Orientada a Objetos (POO), organização de classes, lógica de negócio backend e modelagem inicial.
+> **Aplicação web gamificada desenvolvida para o desafio FYS Heineken, com foco em treinamento de vendas por meio de mecânicas interativas e persistência local de dados.**
 >
-> 🔧 **Tecnologias principais:** Java, Orientação a Objetos, Estrutura de Repositórios.
+> 🔧 **Tecnologias:** HTML5 • CSS3 • JavaScript • GitHub Pages
+> 
+> 🎮 **[Demo Online](https://jessikamelo27-bit.github.io/fys-bakery-conquest)**
 
 #### 📱 [FitMelo](https://github.com/jessikamelo27-bit/fitmelo)
-> **Acompanhamento de Hábitos Saudáveis e Treinos**
+> **Aplicativo voltado ao acompanhamento de hábitos saudáveis, metas de peso e treinos, contando com um assistente inteligente para apoio nutricional e acompanhamento personalizado.**
 >
-> Aplicação voltada para o acompanhamento de rotinas e hábitos de vida saudável. Permite gerenciar atividades diárias, metas de treino e logs de persistência para acompanhamento de evolução pessoal.
->
-> 🔧 **Tecnologias principais:** Java, modelagem relacional de dados.
+> 🔧 **Tecnologias:** Java • Banco de Dados • IA • Persistência de Dados
 
 ---
 
-### 🌱 Foco Atual de Estudos
+### 🌱 Atualmente estudando
 
-*   Aprofundar meus conhecimentos em arquitetura de software utilizando Java e boas práticas de clean code.
-*   Conectar bancos de dados SQL de forma eficiente e performática às minhas aplicações Java (JDBC / JPA / Hibernate).
-*   Explorar novas formas de unir o desenvolvimento de software robusto com a análise e inteligência de dados.
+* Arquitetura de Software com Java
+* Clean Code
+* SQL, JDBC, JPA e Hibernate
+* Power BI
+* Engenharia de Dados
 
 ---
 
@@ -120,6 +133,13 @@ Aqui estão alguns dos principais projetos que desenvolvi ou que tenho orgulho d
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jessikamelo27-bit&layout=compact&theme=radical" alt="Linguagens mais usadas por Jessika" height="195">
   </a>
 </div>
+
+---
+
+### 📫 Vamos conversar?
+
+* 💼 **LinkedIn:** [Acesse meu perfil profissional](https://www.linkedin.com/in/jessika-melo-92891a411)
+* 📧 **E-mail:** [jessika.melo27@gmail.com](mailto:jessika.melo27@gmail.com)
 
 ---
 
